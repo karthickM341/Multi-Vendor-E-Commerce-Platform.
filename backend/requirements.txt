@@ -1,0 +1,22 @@
+# FastAPI
+fastapi
+uvicorn
+# Database
+pymysql
+psycopg2-binary
+# Validation
+pydantic
+pydantic-settings
+email-validator
+# Authentication
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
+python-multipart
+# Environment Variables
+python-dotenv
+# Testing
+pytest
+httpx
+# Utilities
+requests
